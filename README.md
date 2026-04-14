@@ -57,6 +57,19 @@ Filtros:
 
 PUT /movies/:id
 
+## Collection do Postman
+
+A collection com todas as rotas da API está disponível em:
+
+docs/api-filmes-collection.json
+
+Para utilizar:
+
+Abra o Postman
+Clique em "Import"
+Selecione o arquivo JSON
+Teste todas as rotas da API
+
 
 ## Diferenciais
 
